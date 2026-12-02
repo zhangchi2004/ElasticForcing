@@ -4,20 +4,20 @@
 
 ### From Scores to Samples: Elastic Forcing for Autoregressive Video Generation
 
-Chi Zhang<sup>1 &#42;</sup> · Yueyi Liu<sup>1,2 &#42;</sup> · Haoyang Shi<sup>1,3 &#42;</sup> · Ruichuan An<sup>4</sup><br>
-Haoyu Li<sup>2</sup> · Yuhang Wu<sup>1</sup> · Sen Cui<sup>5</sup> · Miao Liu<sup>1 †</sup>
+Chi Zhang<sup>1 &#42;</sup> · Yueyi Liu<sup>1,2 &#42;</sup> · Shi Haoyang<sup>1,3 &#42;</sup> · Ruichuan An<sup>4</sup><br>
+Haoyu Li<sup>2</sup> · Yuhang Wu<sup>1</sup> · Sen Cui<sup>1</sup> · Miao Liu<sup>1 †</sup>
 
 <sup>1</sup> College of AI, Tsinghua University<br>
 <sup>2</sup> IAIR, Xi’an Jiaotong University · <sup>3</sup> Xianghui Academy, Fudan University<br>
-<sup>4</sup> Peking University · <sup>5</sup> BAAI
+<sup>4</sup> Peking University
 
 <sup>&#42;</sup> Equal contribution. &nbsp; <sup>†</sup> Corresponding author.
 
 [Contact Chi Zhang](mailto:imzc.2004@gmail.com) · [Contact Miao Liu](mailto:miaoliu@mail.tsinghua.edu.cn)
 
 [![Paper PDF](https://img.shields.io/badge/Paper-PDF-yellow?style=flat&logo=arxiv&logoColor=white)](docs/elastic-forcing.pdf)
-[![Project Page](https://img.shields.io/badge/Project-Page-orange?style=flat&logo=googlechrome&logoColor=white)](https://video-examples-m8r2v6.pages.dev/)
-[![GitHub Code](https://img.shields.io/badge/GitHub-Code-black?style=flat&logo=github&logoColor=white)](https://github.com/zhangchi2004/Elastic-Forcing)
+[![Project Page](https://img.shields.io/badge/Project-Page-orange?style=flat&logo=googlechrome&logoColor=white)](https://zhangchi2004.github.io/ElasticForcing/)
+[![GitHub Code](https://img.shields.io/badge/GitHub-Code-black?style=flat&logo=github&logoColor=white)](https://github.com/zhangchi2004/ElasticForcing)
 [![Hugging Face Collection](https://img.shields.io/badge/Hugging%20Face-Collection-FFD21E?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/collections/liuyueyi-8/elastic-forcing-6aba0e62a4416b13ae7b13bf)
 
 [1.3B Training & Inference](1.3B/README.md) · [14B Training & Inference](14B/README.md)
@@ -29,6 +29,8 @@ Haoyu Li<sup>2</sup> · Yuhang Wu<sup>1</sup> · Sen Cui<sup>5</sup> · Miao Liu
 Elastic Forcing post-trains few-step autoregressive video generators by matching generated and reference videos in frozen representation spaces. It combines a hybrid Nyström–Monte Carlo distribution estimator with gradient replay. Only the generator is optimized; diffusion score models are not needed during post-training.
 
 Read the implementation through the [paper-to-code guide](docs/paper-to-code.md), which maps the paper's notation to configuration fields, the training loop, the hybrid MMD objective, and gradient replay.
+
+The [project page](https://zhangchi2004.github.io/ElasticForcing/) includes synchronized UltraVideo-trained EF / Self-Forcing comparisons at 1.3B and 14B, alongside the original video gallery.
 
 ## Models
 
@@ -44,7 +46,7 @@ Both configurations use a distribution batch of 256 generated videos, a differen
 The 1.3B three-encoder configuration achieves **84.25 VBench Total** in the paper. The 14B release targets the **step-80 checkpoint**, retaining the first 80 updates of the original **200-step cosine learning-rate schedule**. This is the **three-encoder, 8,000-reference-video model used in the human and VLM evaluations**; see [evaluated settings](14B/docs/evaluated-settings.md).
 
 ```text
-Elastic-Forcing/
+ElasticForcing/
 ├── 1.3B/                # Three-encoder training and inference
 │   ├── code/
 │   ├── configs/
@@ -61,8 +63,8 @@ Elastic-Forcing/
 ## Getting Started
 
 ```bash
-git clone https://github.com/zhangchi2004/Elastic-Forcing.git
-cd Elastic-Forcing
+git clone https://github.com/zhangchi2004/ElasticForcing.git
+cd ElasticForcing
 
 # Choose one model, then follow its README.
 cd 14B
