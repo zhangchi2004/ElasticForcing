@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Calligraphy",
+    "role": "sf",
+    "file": "videos/calligraphy-sf.mp4",
+    "poster": "posters/calligraphy-sf.jpg",
+    "sha256": "9e39ca2e3cde7a2ace39490fb6a535cc47ac9945df5ba875996b1f4f045758b4"
+  },
+  {
+    "title": "Calligraphy",
+    "role": "ef13",
+    "file": "videos/calligraphy-ef13.mp4",
+    "poster": "posters/calligraphy-ef13.jpg",
+    "sha256": "a4fd0a40567cb0b9058c49a668db06f513b1a23da881c0c0133af7ed91c44bb1"
+  },
+  {
+    "title": "Seaside cycling",
+    "role": "sf",
+    "file": "videos/seaside-cycling-sf.mp4",
+    "poster": "posters/seaside-cycling-sf.jpg",
+    "sha256": "38ac44a5e0387268f30cc74f9fd2f4e2f80afe5ebe913af08ea7fa1022c618ad"
+  },
+  {
+    "title": "Seaside cycling",
+    "role": "ef13",
+    "file": "videos/seaside-cycling-ef13.mp4",
+    "poster": "posters/seaside-cycling-ef13.jpg",
+    "sha256": "850b8291ae211207731c7e59350c46eae7526d55f4c1dc1f7bf034445b86bb39"
+  },
+  {
+    "title": "Battlefield",
+    "role": "sf",
+    "file": "videos/battlefield-sf.mp4",
+    "poster": "posters/battlefield-sf.jpg",
+    "sha256": "2f3d433219d355cba8aeb4388a9cbb8ee3f38a70b8e492d3de2ff83713f62c1d"
+  },
+  {
+    "title": "Battlefield",
+    "role": "ef13",
+    "file": "videos/battlefield-ef13.mp4",
+    "poster": "posters/battlefield-ef13.jpg",
+    "sha256": "4825da4f78ec419e8de0fc9999eb8fdb156c3bdaab25cfc250eb8f4d638e3fc5"
+  },
+  {
+    "title": "Forest photographer",
+    "role": "krea",
+    "file": "videos/forest-photographer-krea.mp4",
+    "poster": "posters/forest-photographer-krea.jpg",
+    "sha256": "e26062cbc896626eb5b6a76a5aa1204b049836edb353f5dac0fc5ebcf6690d0c"
+  },
+  {
+    "title": "Forest photographer",
+    "role": "ef14",
+    "file": "videos/forest-photographer-ef14.mp4",
+    "poster": "posters/forest-photographer-ef14.jpg",
+    "sha256": "30447ad88e1a819c72b7c5b32a2863a0f81c9321e43e72a8d16cec8669745af8"
+  },
+  {
+    "title": "Mountain stream",
+    "role": "krea",
+    "file": "videos/mountain-stream-krea.mp4",
+    "poster": "posters/mountain-stream-krea.jpg",
+    "sha256": "f759c8ea50fecf23bd6d6cf7332e5cde861905100fbd72d8ea2f132ce425fefc"
+  },
+  {
+    "title": "Mountain stream",
+    "role": "ef14",
+    "file": "videos/mountain-stream-ef14.mp4",
+    "poster": "posters/mountain-stream-ef14.jpg",
+    "sha256": "ae5003dbd9ad550b940edd99494f2261c777e121b77ed090be47abf3102abf2a"
+  }
+]
