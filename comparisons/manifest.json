@@ -154,17 +154,17 @@
     "sha256": "5a75ac5624f142cd9a19be068f126f84b12232d4f364c5991d0093864a4669ac"
   },
   {
-    "title": "Mountain steam train",
-    "role": "sf",
-    "file": "videos/mountain-train-sf.mp4",
-    "poster": "posters/mountain-train-sf.jpg",
-    "sha256": "4843d1bf17d96613335c84e15066a15d23f05897e3f5d830f5a2f44a55c8e3cf"
+    "title": "Eiffel Tower rowing",
+    "role": "ef13",
+    "file": "videos/eiffel-tower-ef13.mp4",
+    "poster": "posters/eiffel-tower-ef13.jpg",
+    "sha256": "3ba9f1c1b8289cd8c5199ec6ffc6a6776ad331c87ae551c7c612741a54c31ce3"
   },
   {
-    "title": "Mountain steam train",
-    "role": "ef13",
-    "file": "videos/mountain-train-ef13.mp4",
-    "poster": "posters/mountain-train-ef13.jpg",
-    "sha256": "060ce118ac8045a1522768831b56141c91ed6dbf4c73ff4eb0e7330295c07da7"
+    "title": "Eiffel Tower rowing",
+    "role": "sf",
+    "file": "videos/eiffel-tower-sf.mp4",
+    "poster": "posters/eiffel-tower-sf.jpg",
+    "sha256": "e77579390da1dbf450be4c0c1c1066dbee169ed62b47b8532284822a02a7b6b5"
   }
 ]
