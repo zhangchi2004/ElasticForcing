@@ -1,5 +1,103 @@
 [
   {
+    "title": "Corgi nebula",
+    "role": "krea",
+    "file": "videos/corgi-nebula-krea.mp4",
+    "poster": "posters/corgi-nebula-krea.jpg",
+    "sha256": "ee89b49089f647fa033cc1c5b533bd2ad58ef45921539d68e5e26375991d1f0f"
+  },
+  {
+    "title": "Corgi nebula",
+    "role": "ef14",
+    "file": "videos/corgi-nebula-ef14.mp4",
+    "poster": "posters/corgi-nebula-ef14.jpg",
+    "sha256": "a9264b81ad6abb99291c9d69666dfa5574e6c8523c58226b5ffd9c0a46765df2"
+  },
+  {
+    "title": "Storm trooper",
+    "role": "krea",
+    "file": "videos/storm-trooper-krea.mp4",
+    "poster": "posters/storm-trooper-krea.jpg",
+    "sha256": "bdb917ee2b0fe3d959aedc6a0a5f4edf448cfca96efcb92f854f6d6f2252307f"
+  },
+  {
+    "title": "Storm trooper",
+    "role": "ef14",
+    "file": "videos/storm-trooper-ef14.mp4",
+    "poster": "posters/storm-trooper-ef14.jpg",
+    "sha256": "2baf3409701a76bf627931c7d220357e0c9817a9e85aaa0612a33b726a647cc6"
+  },
+  {
+    "title": "Rock climbing",
+    "role": "krea",
+    "file": "videos/rock-climbing-krea.mp4",
+    "poster": "posters/rock-climbing-krea.jpg",
+    "sha256": "881d78e9c8e4e8f4212cea8a83058e1d22a8aa09eddd672cef0edcf28980c970"
+  },
+  {
+    "title": "Rock climbing",
+    "role": "ef14",
+    "file": "videos/rock-climbing-ef14.mp4",
+    "poster": "posters/rock-climbing-ef14.jpg",
+    "sha256": "229cc3fc001b072b88f23a3e60663b4f0f39c6094b7ada4c8d562886bb92c761"
+  },
+  {
+    "title": "Mountain steam train",
+    "role": "krea",
+    "file": "videos/steam-train-krea.mp4",
+    "poster": "posters/steam-train-krea.jpg",
+    "sha256": "c589172c3f9bea7c2f9ce373c2463714fd78591430bc6fe1f2be39ceb0143604"
+  },
+  {
+    "title": "Mountain steam train",
+    "role": "ef14",
+    "file": "videos/steam-train-ef14.mp4",
+    "poster": "posters/steam-train-ef14.jpg",
+    "sha256": "ec29263f7a7720fed158c2b57e992daabb7ee8e6cc818959a4dd75544cd6a2e5"
+  },
+  {
+    "title": "Eiffel Tower",
+    "role": "krea",
+    "file": "videos/eiffel-tower-krea.mp4",
+    "poster": "posters/eiffel-tower-krea.jpg",
+    "sha256": "d576c24d1e85eb9e84b869c95bcc415ae9360d65f22da7ea97e0cdb2db10e794"
+  },
+  {
+    "title": "Eiffel Tower",
+    "role": "ef14",
+    "file": "videos/eiffel-tower-ef14.mp4",
+    "poster": "posters/eiffel-tower-ef14.jpg",
+    "sha256": "e0d8788e9a059690857a46a35d6b240f47aea7210f88079dc55350f828f429e4"
+  },
+  {
+    "title": "Forest photographer",
+    "role": "krea",
+    "file": "videos/forest-photographer-krea.mp4",
+    "poster": "posters/forest-photographer-krea.jpg",
+    "sha256": "e26062cbc896626eb5b6a76a5aa1204b049836edb353f5dac0fc5ebcf6690d0c"
+  },
+  {
+    "title": "Forest photographer",
+    "role": "ef14",
+    "file": "videos/forest-photographer-ef14.mp4",
+    "poster": "posters/forest-photographer-ef14.jpg",
+    "sha256": "30447ad88e1a819c72b7c5b32a2863a0f81c9321e43e72a8d16cec8669745af8"
+  },
+  {
+    "title": "Mountain stream",
+    "role": "krea",
+    "file": "videos/mountain-stream-krea.mp4",
+    "poster": "posters/mountain-stream-krea.jpg",
+    "sha256": "f759c8ea50fecf23bd6d6cf7332e5cde861905100fbd72d8ea2f132ce425fefc"
+  },
+  {
+    "title": "Mountain stream",
+    "role": "ef14",
+    "file": "videos/mountain-stream-ef14.mp4",
+    "poster": "posters/mountain-stream-ef14.jpg",
+    "sha256": "ae5003dbd9ad550b940edd99494f2261c777e121b77ed090be47abf3102abf2a"
+  },
+  {
     "title": "Calligraphy",
     "role": "sf",
     "file": "videos/calligraphy-sf.mp4",
@@ -40,33 +138,5 @@
     "file": "videos/battlefield-ef13.mp4",
     "poster": "posters/battlefield-ef13.jpg",
     "sha256": "4825da4f78ec419e8de0fc9999eb8fdb156c3bdaab25cfc250eb8f4d638e3fc5"
-  },
-  {
-    "title": "Forest photographer",
-    "role": "krea",
-    "file": "videos/forest-photographer-krea.mp4",
-    "poster": "posters/forest-photographer-krea.jpg",
-    "sha256": "e26062cbc896626eb5b6a76a5aa1204b049836edb353f5dac0fc5ebcf6690d0c"
-  },
-  {
-    "title": "Forest photographer",
-    "role": "ef14",
-    "file": "videos/forest-photographer-ef14.mp4",
-    "poster": "posters/forest-photographer-ef14.jpg",
-    "sha256": "30447ad88e1a819c72b7c5b32a2863a0f81c9321e43e72a8d16cec8669745af8"
-  },
-  {
-    "title": "Mountain stream",
-    "role": "krea",
-    "file": "videos/mountain-stream-krea.mp4",
-    "poster": "posters/mountain-stream-krea.jpg",
-    "sha256": "f759c8ea50fecf23bd6d6cf7332e5cde861905100fbd72d8ea2f132ce425fefc"
-  },
-  {
-    "title": "Mountain stream",
-    "role": "ef14",
-    "file": "videos/mountain-stream-ef14.mp4",
-    "poster": "posters/mountain-stream-ef14.jpg",
-    "sha256": "ae5003dbd9ad550b940edd99494f2261c777e121b77ed090be47abf3102abf2a"
   }
 ]
